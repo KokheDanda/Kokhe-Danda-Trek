@@ -1,0 +1,7 @@
+# Keep Cloudflare's *.pages.dev addresses out of search engines and AI search.
+# The real site is https://kokhedandatrek.com (the custom domain is not affected).
+https://:project.pages.dev/*
+  X-Robots-Tag: noindex
+
+https://:version.:project.pages.dev/*
+  X-Robots-Tag: noindex
