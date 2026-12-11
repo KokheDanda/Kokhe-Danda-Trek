@@ -5,3 +5,7 @@ https://:project.pages.dev/*
 
 https://:version.:project.pages.dev/*
   X-Robots-Tag: noindex
+
+# Duplicate Worker copy of this site on workers.dev
+https://kokhe-danda-trek.kokhedandatrek.workers.dev/*
+  X-Robots-Tag: noindex
